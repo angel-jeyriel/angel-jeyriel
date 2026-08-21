@@ -1,17 +1,19 @@
 ## Hi there 👋 I'm Ebere Austine
 
 **Full-stack Web Developer**  
-Specializing in **PHP**, **Laravel**, **JavaScript**, and **Livewire**.  
-Passionate about building **scalable**, **user-focused** applications that solve real-world problems.
+Specializing in **PHP**, **Laravel**, **JavaScript**, **TypeScript**, and **Livewire**.  
+Experienced software developer passionate about building scalable, user-focused applications that solve real-world problems. AI enthusiast exploring AI-assisted development, automation, intelligent workflows, and emerging technologies.
 
 ---
 
 ### 🚀 Tech Stack
 - 🛠 **Languages**: PHP, JavaScript, TypeScript, HTML, CSS, SQL 
-- 🧱 **Frameworks/Libraries**: Laravel, Livewire, Filament, CodeIgniter 3, jQuery, Alpine.js, Vue.js  
-- 🎨 **Tools**: Git, Composer, NPM, VS Code, Postman  
-- 🗃 **Databases**: MySQL, PostgreSQL, SQLite  
-- 🌐 **Other**: REST APIs, MVC Architecture, Tailwind CSS, Vite
+- 🧱 **Frameworks/Libraries**: Laravel, Livewire, Filament, CodeIgniter 3, jQuery, Alpine.js, Vue.js, Tailwind CSS, Bootstrap 
+- 🎨 **Development Tools**: Git, Composer, NPM, Vite, VS Code, Postman  
+- 🌐 **Backend & APIs**: REST APIs, MVC Architecture, Authentication & Authorization, Third-party API integrations, Payment Gateway Integrations, Firebase Cloud Messaging (FCM)
+- 🗃 **Databases**: MySQL, PostgreSQL, SQLite
+- 💻 **DevOps & Infrastructure**: Linux/Ubuntu, SSH, Git, Laravel Queues, Background Workers, FFmpeg, Process Monitoring, Server Resource Optimization
+- 🧠 **AI & AI-Assisted Development**: Claude AI, Claude Code, AI-assisted coding & debugging, AI-assisted research and technical problem solving, Prompt-driven development workflows, Automation and workflow optimization
 
 ---
 
@@ -40,8 +42,9 @@ Check out some of my projects here on GitHub. I’m always learning, building, a
 
 ### 📫 Let's Connect
 - 📧 Email: [eberechukwuaustine3@gmail.com]
-- 🌐 Portfolio: [https://austine.free.nf]
 <!--
+  - 🌐 Portfolio: [https://austine.free.nf]
+
   - 💼 LinkedIn: [linkedin.com/in/yourusername]
 
   ---
