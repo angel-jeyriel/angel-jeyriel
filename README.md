@@ -13,7 +13,7 @@ Experienced software developer passionate about building scalable, user-focused 
 - 🌐 **Backend & APIs**: REST APIs, MVC Architecture, Authentication & Authorization, Third-party API integrations, Payment Gateway Integrations, Firebase Cloud Messaging (FCM)
 - 🗃 **Databases**: MySQL, PostgreSQL, SQLite
 - 💻 **DevOps & Infrastructure**: Linux/Ubuntu, SSH, Git, Laravel Queues, Background Workers, FFmpeg, Process Monitoring, Server Resource Optimization
-- 🧠 **AI & AI-Assisted Development**: Claude AI, Claude Code, AI-assisted coding & debugging, AI-assisted research and technical problem solving, Prompt-driven development workflows, Automation and workflow optimization
+- 🧠 **AI & AI-Assisted Development**: Claude AI, Claude Code, ChatGPT Codex, AI-assisted coding & debugging, AI-assisted research and technical problem solving, Prompt-driven development workflows, Automation and workflow optimization
 
 ---
 
