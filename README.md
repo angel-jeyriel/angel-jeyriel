@@ -20,8 +20,8 @@ Experienced software developer passionate about building scalable, user-focused 
 ### 🛠️ Projects & Contributions
 Check out some of my projects here on GitHub. I’m always learning, building, and improving.
 
-- 💼 Currently working on: Laravel-powered Expense Tracker Web Application  
-- 📦 Recent work: Authentication systems, CBT systems, Admin dashboards and modern UI components
+- 💼 Currently working on: A geospatial land-mapping platform with a high-performance Laravel Rust + PostGIS REST API and an interactive Nuxt map client.
+- 📦 Recent work: Expense Trackers, Authentication systems, CBT systems, Admin dashboards and modern UI components
 
 ---
 
